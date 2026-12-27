@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" width="100%" alt="EH-Mohamed Cyber Security Banner" />
+<img src="https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=00FF41" width="100%" alt="EH-Mohamed Cyber Security Banner" />
 
 <br/>
 
